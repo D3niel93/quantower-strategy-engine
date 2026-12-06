@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><TargetFramework>net10.0</TargetFramework><EnableDefaultCompileItems>false</EnableDefaultCompileItems><AssemblyName>QuantResearchAutonomous</AssemblyName><AlgoType>Strategy</AlgoType></PropertyGroup>
+  <Target Name="ValidateSdk" BeforeTargets="ResolveReferences" Condition="!Exists('$(QuantowerSdkPath)')"><Error Text="Supply -p:QuantowerSdkPath with your installed platform SDK DLL. No vendor binaries are bundled."/></Target>
+  <ItemGroup><Reference Include="TradingPlatform.BusinessLayer"><HintPath>$(QuantowerSdkPath)</HintPath><Private>false</Private></Reference><Compile Include="Models.cs"/><Compile Include="SignalEngine.cs"/><Compile Include="DailyVxn.cs"/><Compile Include="QuantowerRuntime.cs"/></ItemGroup>
+</Project>

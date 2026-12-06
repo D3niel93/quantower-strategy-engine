@@ -1,0 +1,38 @@
+[
+  {
+    "source_relative_path": "quantower/active_demo/Models.cs",
+    "original_sha256": "731A078FAABC92F368E0E6384FEF3F14942AE875E7DBBEBD730BFC32D57E94A9",
+    "published_path": "Models.cs",
+    "note": "Sanitized research source; archived scripts need original private layout and dependencies."
+  },
+  {
+    "source_relative_path": "quantower/active_demo/SignalEngine.cs",
+    "original_sha256": "218C95CA8DF45CBE03E98333EEEE7835A2485A3249E8DFDBAAC4B44318014930",
+    "published_path": "SignalEngine.cs",
+    "note": "Sanitized research source; archived scripts need original private layout and dependencies."
+  },
+  {
+    "source_relative_path": "quantower/active_demo/DailyVxn.cs",
+    "original_sha256": "C6E3DB5759EE09E098C92B95F2ACC90B875CDB0E425D7FD59348CB83E0712F77",
+    "published_path": "DailyVxn.cs",
+    "note": "Sanitized research source; archived scripts need original private layout and dependencies."
+  },
+  {
+    "source_relative_path": "quantower/active_demo/QuantowerRuntime.cs",
+    "original_sha256": "DAFB8B9137825715271AB2F7B85BA51DEF3078D402E12C8C4D10F67574CB8F0E",
+    "published_path": "QuantowerRuntime.cs",
+    "note": "Sanitized research source; archived scripts need original private layout and dependencies."
+  },
+  {
+    "source_relative_path": "quantower/CVD_Reversal_M6E_Live.cs",
+    "original_sha256": "B4476CD8BAA70EBE07DD311AFB0EB66D630C7F0521042720B1BD70E1956EA448",
+    "published_path": "adapters/CVD_Reversal_M6E_Live.cs",
+    "note": "Sanitized research source; archived scripts need original private layout and dependencies."
+  },
+  {
+    "source_relative_path": "quantower/MCD_FadePDL_PDH_Live.cs",
+    "original_sha256": "727F02DB4BDE3F86440E7C70358E4FDD2BC93A662CACE7E1376E6113803190D9",
+    "published_path": "adapters/MCD_FadePDL_PDH_Live.cs",
+    "note": "Sanitized research source; archived scripts need original private layout and dependencies."
+  }
+]

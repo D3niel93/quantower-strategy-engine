@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><TargetFramework>net10.0</TargetFramework><OutputType>Exe</OutputType><EnableDefaultCompileItems>false</EnableDefaultCompileItems></PropertyGroup>
+  <ItemGroup><Compile Include="Models.cs"/><Compile Include="SignalEngine.cs"/><Compile Include="DailyVxn.cs"/><Compile Include="CoreChecks.cs"/></ItemGroup>
+</Project>
